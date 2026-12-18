@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+
+# Testing & caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated logs / recordings
+*.log
+*.mp4
+*.gif
